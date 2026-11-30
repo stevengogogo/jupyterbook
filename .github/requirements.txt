@@ -1,2 +1,2 @@
-jupyter-book==2.1.7
+jupyter-book==2.2.0
 nbconvert==7.17.2
